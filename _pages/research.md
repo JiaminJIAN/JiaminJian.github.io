@@ -21,7 +21,7 @@ author_profile: true
 **Publications**
 1. Ergodicity and turnpike properties of linear-quadratic mean field control problems.  
    With Erhan Bayraktar.  
-   *Applied Mathematics & Optimization, Vol. 95, Article 13, 42 pages, 2026.* [[<font color="green">Journal</font>](https://link.springer.com/article/10.1007/s00245-026-10533-w)], [[<font color="green">arXiv</font>](https://arxiv.org/abs/2502.08935)]
+   *Applied Mathematics & Optimization, Vol. 95, Article 13, 42 pages, 2027.* [[<font color="green">Journal</font>](https://link.springer.com/article/10.1007/s00245-026-10533-w)], [[<font color="green">arXiv</font>](https://arxiv.org/abs/2502.08935)]
 1. Turnpike properties in linear quadratic Gaussian $N$-player differential games.  
    With Asaf Cohen.  
    *ESAIM: Control, Optimisation and Calculus of Variations, Vol. 32, Article 47, 67 pages, 2026.* [[<font color="green">Journal</font>](https://www.esaim-cocv.org/articles/cocv/abs/2026/01/cocv250233/cocv250233.html)], [[<font color="green">arXiv</font>](https://arxiv.org/abs/2507.11632)] 
