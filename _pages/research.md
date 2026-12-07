@@ -10,13 +10,13 @@ author_profile: true
 **Preprints**
 1. **Quantitative comparison of closed- and open-loop linear-quadratic $N$-player differential games**.  
    With Asaf Cohen.  
-   *arXiv preprint arXiv:2609.06233* [[<font color="green">arXiv</font>](https://arxiv.org/abs/2609.06233)]
+   *arXiv preprint arXiv:2609.06233.* [[<font color="green">arXiv</font>](https://arxiv.org/abs/2609.06233)]
 1. **Long-time behavior and turnpike properties of linear-quadratic graphon mean field control problems**.  
-   With Erhan Bayraktar and Zhongyuan Cao.
-   [[<font color="green">arXiv</font>](https://arxiv.org/abs/2607.18000)]
+   With Erhan Bayraktar and Zhongyuan Cao.  
+   *arXiv preprint arXiv:2607.18000.* [[<font color="green">arXiv</font>](https://arxiv.org/abs/2607.18000)]
 1. **Uniform-in-time convergence and turnpike properties of linear-quadratic mean field control problems with common noise**.  
-   With Erhan Bayraktar.
-   [[<font color="green">arXiv</font>](https://arxiv.org/abs/2601.07815)]
+   With Erhan Bayraktar.  
+   *arXiv preprint arXiv:2601.07815.* [[<font color="green">arXiv</font>](https://arxiv.org/abs/2601.07815)]
 
 **Publications**
 1. Ergodicity and turnpike properties of linear-quadratic mean field control problems.  
