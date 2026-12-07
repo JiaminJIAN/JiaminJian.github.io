@@ -40,14 +40,6 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-@media screen and (min-width: $large) {
-  #main,
-  .masthead__inner-wrap,
-  .page__footer footer {
-    max-width: 1440px;
-  }
-}
-
 a,
 u {
   text-decoration: none !important;
