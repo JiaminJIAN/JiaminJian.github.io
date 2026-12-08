@@ -11,12 +11,12 @@ author_profile: true
 1. <span class="paper-title">Quantitative comparison of closed- and open-loop linear-quadratic $N$-player differential games.</span>  
    <span class="paper-authors">With Asaf Cohen.</span>  
    <span class="paper-venue">*arXiv:2609.06233.*</span> [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2609.06233)]
-1. <span class="paper-title">Long-time behavior and turnpike properties of linear-quadratic graphon mean field control problems.  
-   <span class="paper-authors">With Erhan Bayraktar and Zhongyuan Cao.  
-   <span class="paper-venue">*arXiv:2607.18000.* [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2607.18000)]
-1. <span class="paper-title">Uniform-in-time convergence and turnpike properties of linear-quadratic mean field control problems with common noise.  
-   <span class="paper-authors">With Erhan Bayraktar.  
-   <span class="paper-venue">*arXiv:2601.07815.* [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2601.07815)]
+1. <span class="paper-title">Long-time behavior and turnpike properties of linear-quadratic graphon mean field control problems.</span>  
+   <span class="paper-authors">With Erhan Bayraktar and Zhongyuan Cao.</span>  
+   <span class="paper-venue">*arXiv:2607.18000.*</span> [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2607.18000)]
+1. <span class="paper-title">Uniform-in-time convergence and turnpike properties of linear-quadratic mean field control problems with common noise.</span>  
+   <span class="paper-authors">With Erhan Bayraktar.</span>  
+   <span class="paper-venue">*arXiv:2601.07815.*</span> [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2601.07815)]
 
 **Publications**
 1. <span class="paper-title">Ergodicity and turnpike properties of linear-quadratic mean field control problems.  
