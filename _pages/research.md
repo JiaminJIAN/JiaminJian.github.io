@@ -8,9 +8,9 @@ author_profile: true
 
 
 **Preprints**
-1. <span class="paper-title">Quantitative comparison of closed- and open-loop linear-quadratic $N$-player differential games.  
-   <span class="paper-authors">With Asaf Cohen.  
-   <span class="paper-venue">*arXiv:2609.06233.* [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2609.06233)]
+1. <span class="paper-title">Quantitative comparison of closed- and open-loop linear-quadratic $N$-player differential games.</span><br>  
+   <span class="paper-authors">With Asaf Cohen.</span><br>  
+   <span class="paper-venue">*arXiv:2609.06233.*</span> [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2609.06233)]
 1. <span class="paper-title">Long-time behavior and turnpike properties of linear-quadratic graphon mean field control problems.  
    <span class="paper-authors">With Erhan Bayraktar and Zhongyuan Cao.  
    <span class="paper-venue">*arXiv:2607.18000.* [[<font color="#0366d6">arXiv</font>](https://arxiv.org/abs/2607.18000)]
