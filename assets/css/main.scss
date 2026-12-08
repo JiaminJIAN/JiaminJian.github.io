@@ -44,3 +44,10 @@ a,
 u {
   text-decoration: none !important;
 }
+
+.page__content a:hover,
+.page__content a:focus-visible {
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 0.15em;
+}
