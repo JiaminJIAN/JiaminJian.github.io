@@ -10,7 +10,7 @@ redirect_from:
 
 <style>
   .page__content a:any-link {
-    color: #008000;
+    color: #0366d6;
   }
 </style>
 
