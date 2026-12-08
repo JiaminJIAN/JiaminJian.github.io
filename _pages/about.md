@@ -8,6 +8,12 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+  .page__content a:any-link {
+    color: #008000;
+  }
+</style>
+
 
 I am a Postdoctoral Assistant Professor in the [Department of Mathematics](https://lsa.umich.edu/math) at [University of Michigan](https://umich.edu), where I work with Prof. [Erhan Bayraktar](https://sites.lsa.umich.edu/erhan/) and Prof. [Asaf Cohen](https://sites.google.com/site/asafcohentau/). My research interests include stochastic control, stochastic differential games, mean field control and games, and financial mathematics.
 
