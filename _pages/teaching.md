@@ -5,7 +5,7 @@ author_profile: true
 ---
 <br>
 
-**University of Michigan, Instructor**
+**University of Michigan, Ann Arbor, Instructor**
 - MATH 423: Mathematics of Finance
   - Fall 2026 (2 sections)
   - Winter 2026
