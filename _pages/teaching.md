@@ -7,10 +7,10 @@ author_profile: true
 
 **University of Michigan, Lecturer**
 - MATH 423: Mathematics of Finance
-  - Fall 2026, 2 sections
+  - Fall 2026 (2 sections)
   - Winter 2026
-  - Fall 2025, 2 sections
-  - Fall 2024, 2 sections
+  - Fall 2025 (2 sections)
+  - Fall 2024 (2 sections)
 - MATH 472: Numerical Methods with Financial Applications
   - Winter 2025
 
